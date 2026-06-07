@@ -1,0 +1,6 @@
+# cointainer, db names
+dcmnt-db, dcmnt_production, dcmnt_production_cable, dcmnt_production_cache, dcmnt_production_queue
+qrto-db, qrto_production, qrto_production_cable, qrto_production_cache, qrto_production_queue
+medidocs-db, medidocs_production, medidocs_production_cable, medidocs_production_cache, medidocs_production_queue
+maigister-db, maigister_production
+
